@@ -11,7 +11,7 @@
         <h1>Buku Tamu Kampus</h1>
         <p>Semua kolom wajib diisi. Data tidak disimpan permanen.</p>
 
-        <form action="proses.php" method="post">
+        <form action="proses.php" method="post" novalidate>
 
             <label for="nama">Nama</label>
             <input id="nama" name="nama" type="text"
